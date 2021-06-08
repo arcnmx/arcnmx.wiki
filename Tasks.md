@@ -34,11 +34,11 @@ Sorted in a rough priority order?
 - [ ] nnoiseless package that can be used to override rnnoise
 - [ ] migrate server off DO
 - [ ] set up more public sites
-- [ ] consider re-enabling X compositor
 - [ ] make exmc:// URLs work
 	- [ ] in urxvt
 	- [ ] in firefox
 - [ ] deploy qapi-rs update
+- [ ] screenstub clipboard solution/support
 - [ ] set up video pipelines
 	- [ ] handycam
 	- [ ] gstreamer jpeg truncate filter
@@ -63,7 +63,34 @@ Sorted in a rough priority order?
 		- [ ] evaluate and decide on a better provider
 	- [ ] update examples
 - [ ] objective wakefulness testing
-	- and other mood tracking indicators?
+	- and other mood/sleep tracking indicators?
 - [ ] firefox UI rewrite
 - [ ] fix buggy zsh completion cursor positioning
 - [ ] asset/inventory management system
+- [ ] fix laptop audio
+- [ ] investigate and try out org-roam
+
+## Boring
+
+More boring existence and organizational things.
+
+- [ ] practice keyboard layout stuff
+- [ ] soundproof door
+- [ ] exercise routine
+- [ ] write more status updates
+- [ ] merge all this into taskwarrior
+- [ ] address backlog of emails and records
+	- set up a workflow and slowly work on this each day?
+- [ ] take some time to learn basics of fd and sd
+- [ ] consider re-enabling X compositor
+- [ ] recycle old hardware
+- [ ] set up dev cams?
+- [ ] get/find extension cable for headset
+	- either trrs or 2x trs cables
+- [ ] investigate tmux alternatives
+	- maybe abduco with `vim +term` and make it easy to reattach/list?
+	- i3 export/reopen to save layouts
+	- wezterm?
+	- not so relevant until pandemic ends
+- [ ] figure out vpn situation
+	- not so relevant until pandemic ends
