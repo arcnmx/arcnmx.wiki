@@ -4,6 +4,9 @@ Tracking things that need doing, and ~~probably will~~ might be done eventually.
 
 Sorted in a rough priority order?
 
+- [x] recording stuff.rec
+- [x] coc disable cursor hover
+- [ ] sort task list more
 - [ ] set up audio pipelines
 	- [ ] stream
 		- [ ] dual audio for rhythm games?
@@ -63,3 +66,4 @@ Sorted in a rough priority order?
 	- and other mood tracking indicators?
 - [ ] firefox UI rewrite
 - [ ] fix buggy zsh completion cursor positioning
+- [ ] asset/inventory management system
