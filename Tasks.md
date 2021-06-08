@@ -1,0 +1,65 @@
+# Tasks
+
+Tracking things that need doing, and ~~probably will~~ might be done eventually.
+
+Sorted in a rough priority order?
+
+- [ ] set up audio pipelines
+	- [ ] stream
+		- [ ] dual audio for rhythm games?
+	- [ ] pipewire config
+		- [ ] move from session manager to wireplumber
+		- [ ] rnnoise ladspa
+		- [ ] webrtc pipewire
+	- [ ] write a paswitch replacement
+		- should support source remapping as well as sinks
+		- pipewire-specific doesn't even really matter?
+	- [ ] find or write a new mixer for volume control
+		- ncpamixer is crashy garbage, and even worse on pipewire
+		- pavucontrol is invasive with how it monitors all streams for visual feedback, plus gui bad
+		- pulse api is still probably ideal at this point?
+- [ ] move from feh to imv
+	- [ ] configure as a home-manager module
+		- things like default scale settings?
+	- [ ] decide on and config keybinds
+	- [ ] resolve issue where it doesn't exit when its window is closed
+	- [ ] filter out the silly tiff warnings
+	- [ ] made an alias that always runs it in background?
+- [ ] fix nixexpr/actions failure
+	- what package in cache is corrupt?
+	- can it be worked around by changing the derivation?
+- [ ] nnoiseless package that can be used to override rnnoise
+- [ ] migrate server off DO
+- [ ] set up more public sites
+- [ ] consider re-enabling X compositor
+- [ ] make exmc:// URLs work
+	- [ ] in urxvt
+	- [ ] in firefox
+- [ ] deploy qapi-rs update
+- [ ] set up video pipelines
+	- [ ] handycam
+	- [ ] gstreamer jpeg truncate filter
+		- or just fix the buggy v4l2 drivers?
+	- [ ] looking-glass windows host app
+		- [ ] cross-compile from nix
+		- [ ] fix fbc rotation capture
+		- [ ] restrict capture speed?
+	- [ ] ferry video out of obs without encoder
+	- [ ] stream video tee and do more fanciness
+		- gstreamer ipc? v4l2 loopback? pipewire link?
+	- [ ] pipewire video?
+- [ ] finish the silly nix drv rust parser
+	- stop worrying about perfection and layers, just finish it!
+- [ ] expand mumble rpc commands
+	- alternatively add keybinds instead
+	- bonus points for exposing all keybinds commands over rpc
+- [ ] finalize mpd-youtube-dl
+- [ ] tf-nix updates
+	- [ ] fix bugs
+	- [ ] move example away from DO
+		- [ ] evaluate and decide on a better provider
+	- [ ] update examples
+- [ ] objective wakefulness testing
+	- and other mood tracking indicators?
+- [ ] firefox UI rewrite
+- [ ] fix buggy zsh completion cursor positioning
