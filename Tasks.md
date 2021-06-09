@@ -6,10 +6,10 @@ Sorted in a rough priority order?
 
 - [x] recording stuff.rec
 - [x] coc disable cursor hover
-- [ ] sort task list more
+- [x] sort task list more
 - [ ] set up audio pipelines
-	- [ ] stream
-		- [ ] dual audio for rhythm games?
+	- [x] stream
+		- [x] dual audio for rhythm games?
 	- [ ] pipewire config
 		- [ ] move from session manager to wireplumber
 		- [ ] rnnoise ladspa
@@ -21,6 +21,10 @@ Sorted in a rough priority order?
 		- ncpamixer is crashy garbage, and even worse on pipewire
 		- pavucontrol is invasive with how it monitors all streams for visual feedback, plus gui bad
 		- pulse api is still probably ideal at this point?
+- [ ] import djmax songlist into rhythmq
+- [ ] flickering monitor is annoying
+	- monitor is unnecessary but ehh
+- [ ] irc
 - [ ] move from feh to imv
 	- [ ] configure as a home-manager module
 		- things like default scale settings?
@@ -62,6 +66,7 @@ Sorted in a rough priority order?
 	- [ ] move example away from DO
 		- [ ] evaluate and decide on a better provider
 	- [ ] update examples
+	- [ ] support 1.0
 - [ ] objective wakefulness testing
 	- and other mood/sleep tracking indicators?
 - [ ] firefox UI rewrite
@@ -74,6 +79,7 @@ Sorted in a rough priority order?
 
 More boring existence and organizational things.
 
+- [ ] convert echo
 - [ ] practice keyboard layout stuff
 - [ ] soundproof door
 - [ ] exercise routine
