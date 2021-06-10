@@ -11,7 +11,11 @@ Sorted in a rough priority order?
 	- [x] stream
 		- [x] dual audio for rhythm games?
 	- [ ] pipewire config
+		- [ ] write UCM profiles
+		- [ ] compile new "remap" plugin for old alsa, provide via ALSA_PLUGIN_DIR
 		- [ ] move from session manager to wireplumber
+			- [ ] lua events that propagate volume changes from virtual sinks to devices
+			- [ ] disable monitor-volume on null sinks
 		- [ ] rnnoise ladspa
 		- [ ] webrtc pipewire
 	- [ ] write a paswitch replacement
@@ -38,6 +42,7 @@ Sorted in a rough priority order?
 - [ ] nnoiseless package that can be used to override rnnoise
 - [ ] migrate server off DO
 - [ ] set up more public sites
+- [ ] disable twitch video autoplay
 - [ ] make exmc:// URLs work
 	- [ ] in urxvt
 	- [ ] in firefox
@@ -51,6 +56,7 @@ Sorted in a rough priority order?
 		- [ ] cross-compile from nix
 		- [ ] fix fbc rotation capture
 		- [ ] restrict capture speed?
+			- ensure host only captures as often as the client need new frames - assuming it doesn't already
 	- [ ] ferry video out of obs without encoder
 	- [ ] stream video tee and do more fanciness
 		- gstreamer ipc? v4l2 loopback? pipewire link?
@@ -80,6 +86,7 @@ Sorted in a rough priority order?
 More boring existence and organizational things.
 
 - [ ] convert echo
+- [ ] go to post office and pick up mail
 - [ ] practice keyboard layout stuff
 - [ ] soundproof door
 - [ ] exercise routine
