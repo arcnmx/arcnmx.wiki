@@ -11,8 +11,10 @@ Sorted in a rough priority order?
 	- [x] stream
 		- [x] dual audio for rhythm games?
 	- [ ] pipewire config
-		- [ ] write UCM profiles
-		- [ ] compile new "remap" plugin for old alsa, provide via ALSA_PLUGIN_DIR
+		- [x] write UCM profiles
+			- [ ] Modifiers should show as profiles
+			- [ ] S/PDIF device not showing?
+		- [x] compile new "remap" plugin for old alsa, provide via ALSA_PLUGIN_DIR
 		- [ ] move from session manager to wireplumber
 			- [ ] lua events that propagate volume changes from virtual sinks to devices
 			- [ ] disable monitor-volume on null sinks
@@ -26,6 +28,8 @@ Sorted in a rough priority order?
 		- pavucontrol is invasive with how it monitors all streams for visual feedback, plus gui bad
 		- pulse api is still probably ideal at this point?
 - [ ] import djmax songlist into rhythmq
+- [ ] fix nixexprs-rust ci
+- [ ] weechat buffer management/sorting/nav
 - [ ] flickering monitor is annoying
 	- monitor is unnecessary but ehh
 - [ ] irc
@@ -87,6 +91,7 @@ More boring existence and organizational things.
 
 - [ ] convert echo
 - [ ] go to post office and pick up mail
+- [ ] fix bios settings
 - [ ] practice keyboard layout stuff
 - [ ] soundproof door
 - [ ] exercise routine
@@ -97,6 +102,8 @@ More boring existence and organizational things.
 - [ ] take some time to learn basics of fd and sd
 - [ ] consider re-enabling X compositor
 - [ ] recycle old hardware
+- [ ] fix glasses with super glue
+- [ ] ctrl+scroll in urxvt is actually really useful
 - [ ] set up dev cams?
 - [ ] get/find extension cable for headset
 	- either trrs or 2x trs cables
@@ -107,3 +114,5 @@ More boring existence and organizational things.
 	- not so relevant until pandemic ends
 - [ ] figure out vpn situation
 	- not so relevant until pandemic ends
+
+<!-- vim: :set signcolumn=no : -->
