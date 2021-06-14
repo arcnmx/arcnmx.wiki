@@ -12,14 +12,15 @@ Sorted in a rough priority order?
 		- [x] dual audio for rhythm games?
 	- [ ] pipewire config
 		- [x] write UCM profiles
+			- [x] S/PDIF device not showing?
 			- [ ] Modifiers should show as profiles
-			- [ ] S/PDIF device not showing?
 		- [x] compile new "remap" plugin for old alsa, provide via ALSA_PLUGIN_DIR
 		- [ ] move from session manager to wireplumber
 			- [ ] lua events that propagate volume changes from virtual sinks to devices
 			- [ ] disable monitor-volume on null sinks
 		- [ ] rnnoise ladspa
 		- [ ] webrtc pipewire
+	- [ ] convert asound remap config into nix
 	- [ ] write a paswitch replacement
 		- should support source remapping as well as sinks
 		- pipewire-specific doesn't even really matter?
@@ -27,7 +28,11 @@ Sorted in a rough priority order?
 		- ncpamixer is crashy garbage, and even worse on pipewire
 		- pavucontrol is invasive with how it monitors all streams for visual feedback, plus gui bad
 		- pulse api is still probably ideal at this point?
-- [ ] import djmax songlist into rhythmq
+- [ ] obs-nvfbc
+	- [x] derivation
+	- [ ] privdata
+- [x] import djmax songlist into rhythmq
+	- [ ] upload and enable all packs (in order)
 - [ ] fix nixexprs-rust ci
 - [ ] weechat buffer management/sorting/nav
 - [ ] flickering monitor is annoying
@@ -40,7 +45,7 @@ Sorted in a rough priority order?
 	- [ ] resolve issue where it doesn't exit when its window is closed
 	- [ ] filter out the silly tiff warnings
 	- [ ] made an alias that always runs it in background?
-- [ ] fix nixexpr/actions failure
+- [x] fix nixexpr/actions failure
 	- what package in cache is corrupt?
 	- can it be worked around by changing the derivation?
 - [ ] nnoiseless package that can be used to override rnnoise
