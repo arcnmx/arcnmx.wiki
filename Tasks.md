@@ -7,9 +7,12 @@ Sorted in a rough priority order?
 - [x] recording stuff.rec
 - [x] coc disable cursor hover
 - [x] sort task list more
+- [ ] update mautrix-whatsapp
 - [ ] set up audio pipelines
 	- [x] stream
 		- [x] dual audio for rhythm games?
+		- [ ] auto mute depending on song played
+			- just store archives with original audio instead?
 	- [ ] pipewire config
 		- [x] write UCM profiles
 			- [x] S/PDIF device not showing?
@@ -38,6 +41,7 @@ Sorted in a rough priority order?
 - [ ] flickering monitor is annoying
 	- monitor is unnecessary but ehh
 - [ ] irc
+		- [ ] heisenbridge
 - [ ] move from feh to imv
 	- [ ] configure as a home-manager module
 		- things like default scale settings?
@@ -48,6 +52,7 @@ Sorted in a rough priority order?
 - [x] fix nixexpr/actions failure
 	- what package in cache is corrupt?
 	- can it be worked around by changing the derivation?
+- [ ] figure out layout
 - [ ] nnoiseless package that can be used to override rnnoise
 - [ ] migrate server off DO
 - [ ] set up more public sites
@@ -59,8 +64,11 @@ Sorted in a rough priority order?
 - [ ] screenstub clipboard solution/support
 - [ ] set up video pipelines
 	- [ ] handycam
-	- [ ] gstreamer jpeg truncate filter
-		- or just fix the buggy v4l2 drivers?
+	- [x] gstreamer jpeg truncate filter
+		- [ ] pipeline needs to trigger i2c sensor conf
+		- [ ] set up systemd service
+			- gst-rtsp-launch or just plain socket activation?
+				- latter would avoid using slow rtpjpegpay so...
 	- [ ] looking-glass windows host app
 		- [ ] cross-compile from nix
 		- [ ] fix fbc rotation capture
@@ -95,7 +103,8 @@ Sorted in a rough priority order?
 More boring existence and organizational things.
 
 - [ ] convert echo
-- [ ] go to post office and pick up mail
+- [x] go to post office and pick up mail
+- [ ] print amazon return label
 - [ ] fix bios settings
 - [ ] practice keyboard layout stuff
 - [ ] soundproof door
