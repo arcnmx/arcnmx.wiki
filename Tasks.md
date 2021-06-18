@@ -7,7 +7,7 @@ Sorted in a rough priority order?
 - [x] recording stuff.rec
 - [x] coc disable cursor hover
 - [x] sort task list more
-- [ ] update mautrix-whatsapp
+- [x] update mautrix-whatsapp
 - [ ] set up audio pipelines
 	- [x] stream
 		- [x] dual audio for rhythm games?
@@ -35,11 +35,10 @@ Sorted in a rough priority order?
 	- [x] derivation
 	- [ ] privdata
 - [x] import djmax songlist into rhythmq
-	- [ ] upload and enable all packs (in order)
-- [ ] fix nixexprs-rust ci
+	- [x] upload and enable all packs (in order)
+- [x] fix nixexprs-rust ci
 - [ ] weechat buffer management/sorting/nav
-- [ ] flickering monitor is annoying
-	- monitor is unnecessary but ehh
+- [x] flickering monitor is annoying
 - [ ] irc
 		- [ ] heisenbridge
 - [ ] move from feh to imv
@@ -56,30 +55,35 @@ Sorted in a rough priority order?
 - [ ] nnoiseless package that can be used to override rnnoise
 - [ ] migrate server off DO
 - [ ] set up more public sites
-- [ ] disable twitch video autoplay
+- [x] disable twitch video autoplay
+	- [tracked by bttv](https://github.com/night/betterttv/issues/4405)
 - [ ] make exmc:// URLs work
 	- [ ] in urxvt
 	- [ ] in firefox
 - [ ] deploy qapi-rs update
 - [ ] screenstub clipboard solution/support
 - [ ] set up video pipelines
-	- [ ] handycam
+	- [x] handycam
 	- [x] gstreamer jpeg truncate filter
 		- [ ] pipeline needs to trigger i2c sensor conf
 		- [ ] set up systemd service
 			- gst-rtsp-launch or just plain socket activation?
 				- latter would avoid using slow rtpjpegpay so...
+				- rtsp-launch also adds like 0.5s latency for some reason???
+			- [ ] check latency with gst rtp pay thing
+				- [ ] check latency with tcp vs udp
 	- [ ] looking-glass windows host app
 		- [ ] cross-compile from nix
 		- [ ] fix fbc rotation capture
 		- [ ] restrict capture speed?
 			- ensure host only captures as often as the client need new frames - assuming it doesn't already
-	- [ ] ferry video out of obs without encoder
+	- [x] run obs with gst plugin
+	- [x] ferry video out of obs without encoder
+		- problem: multitrack flv may not be available in ffmpeg/gstreamer?
 	- [ ] stream video tee and do more fanciness
 		- gstreamer ipc? v4l2 loopback? pipewire link?
 	- [ ] pipewire video?
 - [ ] finish the silly nix drv rust parser
-	- stop worrying about perfection and layers, just finish it!
 - [ ] expand mumble rpc commands
 	- alternatively add keybinds instead
 	- bonus points for exposing all keybinds commands over rpc
@@ -105,7 +109,11 @@ More boring existence and organizational things.
 - [ ] convert echo
 - [x] go to post office and pick up mail
 - [ ] print amazon return label
+- [ ] get cosmothing
+- [ ] call person
 - [ ] fix bios settings
+	- [ ] figure out max 1T speed
+	- [ ] figure out per-ccx freq limits
 - [ ] practice keyboard layout stuff
 - [ ] soundproof door
 - [ ] exercise routine
