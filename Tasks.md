@@ -40,7 +40,7 @@ Sorted in a rough priority order?
 - [ ] weechat buffer management/sorting/nav
 - [x] flickering monitor is annoying
 - [ ] irc
-		- [ ] heisenbridge
+	- [ ] heisenbridge
 - [ ] move from feh to imv
 	- [ ] configure as a home-manager module
 		- things like default scale settings?
@@ -61,6 +61,7 @@ Sorted in a rough priority order?
 	- [ ] in urxvt
 	- [ ] in firefox
 - [ ] deploy qapi-rs update
+	- [ ] test new codegen with screenstub
 - [ ] screenstub clipboard solution/support
 - [ ] set up video pipelines
 	- [x] handycam
@@ -80,6 +81,7 @@ Sorted in a rough priority order?
 	- [x] run obs with gst plugin
 	- [x] ferry video out of obs without encoder
 		- problem: multitrack flv may not be available in ffmpeg/gstreamer?
+		- solution: turn off vods, upload separately?
 	- [ ] stream video tee and do more fanciness
 		- gstreamer ipc? v4l2 loopback? pipewire link?
 	- [ ] pipewire video?
@@ -93,7 +95,7 @@ Sorted in a rough priority order?
 	- [ ] move example away from DO
 		- [ ] evaluate and decide on a better provider
 	- [ ] update examples
-	- [ ] support 1.0
+	- [x] support 1.0
 - [ ] objective wakefulness testing
 	- and other mood/sleep tracking indicators?
 - [ ] firefox UI rewrite
@@ -107,6 +109,7 @@ Sorted in a rough priority order?
 More boring existence and organizational things.
 
 - [ ] convert echo
+- [ ] install KSM
 - [x] go to post office and pick up mail
 - [ ] print amazon return label
 - [ ] get cosmothing
