@@ -73,6 +73,7 @@ Sorted in a rough priority order?
 				- rtsp-launch also adds like 0.5s latency for some reason???
 			- [ ] check latency with gst rtp pay thing
 				- [ ] check latency with tcp vs udp
+			- [ ] pipeline stalls cause v4l2src to die... why???
 	- [ ] looking-glass windows host app
 		- [ ] cross-compile from nix
 		- [ ] fix fbc rotation capture
