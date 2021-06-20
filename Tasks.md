@@ -82,9 +82,11 @@ Sorted in a rough priority order?
 	- [x] ferry video out of obs without encoder
 		- problem: multitrack flv may not be available in ffmpeg/gstreamer?
 		- solution: turn off vods, upload separately?
-	- [ ] stream video tee and do more fanciness
+	- [x] stream video tee and do more fanciness
 		- gstreamer ipc? v4l2 loopback? pipewire link?
 	- [ ] pipewire video?
+	- [ ] feed video from gst into obs
+		- or just stop using obs entirely?
 - [ ] finish the silly nix drv rust parser
 - [ ] expand mumble rpc commands
 	- alternatively add keybinds instead
@@ -109,6 +111,9 @@ Sorted in a rough priority order?
 More boring existence and organizational things.
 
 - [ ] convert echo
+- [ ] check 'k' key switch and replace it?
+- [ ] follow fed!
+- [x] irc bot
 - [ ] install KSM
 - [x] go to post office and pick up mail
 - [ ] print amazon return label
