@@ -37,7 +37,8 @@ Sorted in a rough priority order?
 - [x] import djmax songlist into rhythmq
 	- [x] upload and enable all packs (in order)
 - [x] fix nixexprs-rust ci
-- [ ] weechat buffer management/sorting/nav
+- [x] weechat buffer management/sorting
+	- [x] navigation
 - [x] flickering monitor is annoying
 - [ ] irc
 	- [ ] heisenbridge
@@ -66,14 +67,21 @@ Sorted in a rough priority order?
 - [ ] set up video pipelines
 	- [x] handycam
 	- [x] gstreamer jpeg truncate filter
-		- [ ] pipeline needs to trigger i2c sensor conf
-		- [ ] set up systemd service
+		- [x] pipeline needs to trigger i2c sensor conf
+			- currently done lazily but w/e
+		- [x] set up systemd service
 			- gst-rtsp-launch or just plain socket activation?
 				- latter would avoid using slow rtpjpegpay so...
 				- rtsp-launch also adds like 0.5s latency for some reason???
-			- [ ] check latency with gst rtp pay thing
-				- [ ] check latency with tcp vs udp
+			- [x] check latency with gst rtp pay thing
+				- seems okay though high cpu usage?
+				- [x] check latency with tcp vs udp
+					- 90% cpu??? tcp is okay as long as bandwidth is under link speed but... vs 50% using tcpserversink :<
 			- [ ] pipeline stalls cause v4l2src to die... why???
+				- v4l2loopback seems like a buggy mess but also I blame gst for buffering more buffers than I'm asking it to..?
+				- if I had to guess it's that videoconvert is happening in-place..?
+	- [ ] gstreamer programmable pipeline
+		- [ ] change encoding quality (or move to gpu) when system overloaded
 	- [ ] looking-glass windows host app
 		- [ ] cross-compile from nix
 		- [ ] fix fbc rotation capture
@@ -102,6 +110,7 @@ Sorted in a rough priority order?
 - [ ] objective wakefulness testing
 	- and other mood/sleep tracking indicators?
 - [ ] firefox UI rewrite
+- [ ] unbind `^C` in normal mode
 - [ ] fix buggy zsh completion cursor positioning
 - [ ] asset/inventory management system
 - [ ] fix laptop audio
@@ -111,14 +120,21 @@ Sorted in a rough priority order?
 
 More boring existence and organizational things.
 
-- [ ] convert echo
-- [ ] check 'k' key switch and replace it?
-- [ ] follow fed!
+- [x] buy 2x trs extension
+- [x] delete stored stream encodes, also put them in subfolder
+	- [ ] automate this conversion
+- [ ] get more usb ports for power?
+- [x] clean monitor screens (turn off first!)
+- [x] convert echo
+- [x] check 'k' key switch and replace it?
+	- covered it in coffee so whatever too late now
 - [x] irc bot
-- [ ] install KSM
+- [x] install KSM
+	- [x] unnamed clone too/instead?
+	- [x] get songs
 - [x] go to post office and pick up mail
-- [ ] print amazon return label
-- [ ] get cosmothing
+- [x] print amazon return label
+- [x] get cosmothing
 - [ ] call person
 - [ ] fix bios settings
 	- [ ] figure out max 1T speed
@@ -133,7 +149,8 @@ More boring existence and organizational things.
 - [ ] take some time to learn basics of fd and sd
 - [ ] consider re-enabling X compositor
 - [ ] recycle old hardware
-- [ ] fix glasses with super glue
+- [x] fix glasses with super glue
+	- I just snapped them instead
 - [ ] ctrl+scroll in urxvt is actually really useful
 - [ ] set up dev cams?
 - [ ] get/find extension cable for headset
@@ -146,4 +163,4 @@ More boring existence and organizational things.
 - [ ] figure out vpn situation
 	- not so relevant until pandemic ends
 
-<!-- vim: :set signcolumn=no : -->
+<!-- vim: :set signcolumn=no nonumber norelativenumber cmdheight=1 : -->
