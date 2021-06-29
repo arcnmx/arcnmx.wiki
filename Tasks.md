@@ -48,7 +48,7 @@ Sorted in a rough priority order?
 	- [ ] decide on and config keybinds
 	- [ ] resolve issue where it doesn't exit when its window is closed
 	- [ ] filter out the silly tiff warnings
-	- [ ] made an alias that always runs it in background?
+	- [ ] make an alias that always runs it in background?
 - [x] fix nixexpr/actions failure
 	- what package in cache is corrupt?
 	- can it be worked around by changing the derivation?
@@ -120,9 +120,27 @@ Sorted in a rough priority order?
 
 More boring existence and organizational things.
 
+- [ ] find kit train vod
+- [x] recover keyboard from coffee bath
+	- [x] check all sockets
+	- [x] put case together
+	- [x] pick switches
+		- 50x FFFF tactile main
+		- 9x Turq tealios ??g mods
+		- 7x box jade esc+ctrl
+		- 16x box pink fn
+		- 12x halo trues/clears
+		- 4x NK Cream arrows
+		- 1x Turq tealios 63g Space
+		- [x] remove pcb mount stems
+	- [x] pick keycaps
+	- [x] put together
+	- [x] adjust!
+- [x] put label thing on switch
 - [x] buy 2x trs extension
 - [x] delete stored stream encodes, also put them in subfolder
-	- [ ] automate this conversion
+	- [x] automate this conversion
+	- [ ] automate deletion/cleanup
 - [ ] get more usb ports for power?
 - [x] clean monitor screens (turn off first!)
 - [x] convert echo
@@ -147,13 +165,18 @@ More boring existence and organizational things.
 - [ ] address backlog of emails and records
 	- set up a workflow and slowly work on this each day?
 - [ ] take some time to learn basics of fd and sd
-- [ ] consider re-enabling X compositor
+- [x] consider re-enabling X compositor
+	- [ ] decide whether to keep or not
+	- without firefox: usage around 1500MB total (~400 of that mpv?)
+	- with firefox: usage around 2500MB total
+		- with picom: little difference?
 - [ ] recycle old hardware
 - [x] fix glasses with super glue
 	- I just snapped them instead
 - [ ] ctrl+scroll in urxvt is actually really useful
+	- [ ] this should be a thing in your browser too
 - [ ] set up dev cams?
-- [ ] get/find extension cable for headset
+- [x] get/find extension cable for headset
 	- either trrs or 2x trs cables
 - [ ] investigate tmux alternatives
 	- maybe abduco with `vim +term` and make it easy to reattach/list?
