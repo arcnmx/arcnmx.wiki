@@ -23,7 +23,7 @@ Sorted in a rough priority order?
 			- [ ] disable monitor-volume on null sinks
 		- [ ] rnnoise ladspa
 		- [ ] webrtc pipewire
-	- [ ] convert asound remap config into nix
+	- [x] convert asound remap config into nix
 	- [ ] write a paswitch replacement
 		- should support source remapping as well as sinks
 		- pipewire-specific doesn't even really matter?
@@ -31,9 +31,16 @@ Sorted in a rough priority order?
 		- ncpamixer is crashy garbage, and even worse on pipewire
 		- pavucontrol is invasive with how it monitors all streams for visual feedback, plus gui bad
 		- pulse api is still probably ideal at this point?
+- [x] fix actions failures
+- [ ] fix stream encode options
+	- [ ] validate av sync
+	- [ ] validate handcam vs game video sync
+	- [ ] framedrops
+- [x] launch recode and more with `nice`
+- [x] add alsa to path despite not enabled
 - [ ] obs-nvfbc
 	- [x] derivation
-	- [ ] privdata
+	- [x] privdata
 - [x] import djmax songlist into rhythmq
 	- [x] upload and enable all packs (in order)
 - [x] fix nixexprs-rust ci
@@ -49,6 +56,8 @@ Sorted in a rough priority order?
 	- [ ] resolve issue where it doesn't exit when its window is closed
 	- [ ] filter out the silly tiff warnings
 	- [ ] make an alias that always runs it in background?
+- [ ] rhythmq alerts / stream notifs
+	- is just a GET? not json though .-.
 - [x] fix nixexpr/actions failure
 	- what package in cache is corrupt?
 	- can it be worked around by changing the derivation?
@@ -83,7 +92,7 @@ Sorted in a rough priority order?
 	- [ ] gstreamer programmable pipeline
 		- [ ] change encoding quality (or move to gpu) when system overloaded
 	- [ ] looking-glass windows host app
-		- [ ] cross-compile from nix
+		- [x] cross-compile from nix
 		- [ ] fix fbc rotation capture
 		- [ ] restrict capture speed?
 			- ensure host only captures as often as the client need new frames - assuming it doesn't already
@@ -120,6 +129,9 @@ Sorted in a rough priority order?
 
 More boring existence and organizational things.
 
+- [ ] organize some boxes
+- [ ] decent terminal mirroring setup
+	- compare tty-share vs warp vs upterm vs tmate vs ttyd vs wetty and gotty?
 - [ ] find kit train vod
 - [x] recover keyboard from coffee bath
 	- [x] check all sockets

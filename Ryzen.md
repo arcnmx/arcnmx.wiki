@@ -66,16 +66,83 @@ Appears stable for the most part with F32/F33?
 
 #### 1933MHz
 
-WHEA very unhappy on F32 and F33j, probably F33 too
+WHEA very unhappy on F32 and F33j, but F33 seems preliminarily okay?
 
 ### Memory Speed/Timings
 
 4x8GB SR Samsung B-Die tweaking
 
-#### 3800 MT/s
-
-Works but needs tweaking. Requires Geardown Mode Enabled.
-
 #### 1T
 
 Testing is required to find a working configuration without Geardown Mode.
+May require excessive voltage or CADBUS adjustment.
+
+3333 MT/s tentatively, but needs more testing. Couldn't get 3400CL14 1T working in any
+configuration. Doesn't seem worth it.
+
+#### CL14
+
+Current validated configuration after 9.5 hours memtest86:
+
+- 3600 MT/s
+- CL14-14-14-28
+- tRC 42
+- tRRDS 4
+- tRRDL 6
+- tWTRS 4
+- tWTRL 12
+- tFAW 16
+- tRDRD_SCL 4
+- tWRRD 3
+- tWRWR_SCL 4
+- tRTP 8
+- tWR 12
+- tCWL 14
+- tRFC 288 (2000\*288/3600 = 160 ns)
+- tRDWR 8
+- 1T GDM Enabled
+
+- ProcODT 60 Ohm
+- VDDG 1000 mV
+- VDDP 1050 mV
+- vSOC 1.1V
+- vDDR 1.45V
+- RttWr Off
+- RttPark RZQ/5
+- Fans 100%
+
+#### CL16
+
+Previously validated on F32:
+
+- 3800 MT/s
+- CL16-14-14-14-28
+- tRC 42
+- tWR 12
+- tRTP 6
+- tRFC 294 (155 ns)
+- tRDWR 7
+- tWRRD 1
+- tRDRDDD 4
+- tRDRDSD 3
+- tWRWRDD 5
+- tWRWRSD 5
+- tRDRD_SCL 3
+- tWRWR_SCL 3
+- 1T GDM Enabled
+
+- ProcODT 53 Ohm
+- CADBUS 40 20 24 24
+- RttWr Off
+- RttPark RZQ/5
+- vSOC 1.112V
+- vDDR 1.40V
+- VDDP 1000 mV
+
+#### Summary
+
+Some notes
+
+- GDM is required, 1T drops the frequency too far to be worth it.
+- 3866CL16 may be worth going for
+- CL14 vs CL16 is a small tradeoff that probably doesn't matter much
