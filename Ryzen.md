@@ -4,6 +4,37 @@ I sometimes obsess over efficiency and speed and things.
 
 ## Zen 3
 
+### Core
+
+#### PBO
+
+- PPT: 250 W
+- TDC: 145 A
+- EDC: 195 A
+	- above 200 makes it unhappy and slower
+- THM: 88C
+- Scalar: <= 2x
+
+#### Curve Optimizer
+
+- Max CPU Boost Clock Override: 125MHz
+- -16, -11, -22, -22, -22, -22, -16, -11
+- -23, -23, -23, -23, -23, -23, -23, -23
+
+(not entirely thoroughly tested, consider -8 a more conservative all-core adjustment)
+
+#### Voltages
+
+VCore: Normal (1.2V)
+DVID: +0.0V
+
+#### LLC
+
+VCore: Turbo
+SOC: High
+VCore Current Protection: Turbo
+PWM Phase: eXm
+
 ### CTR Diagnostic
 
 An archive of relevant results from CTR.
