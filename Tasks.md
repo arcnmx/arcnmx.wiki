@@ -12,6 +12,7 @@ Tracking things that need doing, and ~~probably will~~ might be done eventually.
 
 - [ ] organize some boxes {boring}
 - [ ] gstreamer readonly buffer element to prevent v4l2src buffers from being reused
+- [ ] recycle old hardware {boring}
 - [ ] finish nix drv rust parser
 - [ ] fix laptop audio
 - [ ] migrate server off of DO
@@ -22,12 +23,15 @@ Tracking things that need doing, and ~~probably will~~ might be done eventually.
 
 Roughly sorted by priority.
 
+- [ ] unbox the box
 - [ ] unbind `^C` in normal mode
 - [ ] fix imv [event loop](https://github.com/eXeC64/imv/blob/master/src/x11_window.c#L333) not handling window close events {help}
 - [ ] finish move to polybar
 - [ ] firefox UI rewrite
 - [ ] pipewire ladspa/rnnoise setup
 - [ ] pipewire webrtc
+- [ ] urxvt ctrl+scroll binding/speed
+	- [ ] add to browser?
 - [ ] move to wireplumber
 	- [ ] lua events that propagate volume changes from virtual sinks to devices
 	- [ ] disable monitor-volume on null sinks
@@ -71,11 +75,11 @@ Roughly sorted by priority.
 A wishlist of nice-to-haves and things to eventually fix?
 
 - [ ] ALSA UCM modifiers should show as pipewire profiles
-- [ ] write or find a paswitch replacement {help}
+- [ ] write or find a paswitch replacement
 	- should support source remapping as well as sinks
 	- pipewire-specific doesn't even really matter?
 	- pipewire might have an auto-move follow-default behaviour?
-- [ ] find or write a new mixer for volume control
+- [ ] find or write a new mixer for volume control {help}
 	- ncpamixer is crashy garbage, and even worse on pipewire
 	- pavucontrol is invasive with how it monitors all streams for visual feedback, plus gui bad
 	- pulse api is still probably ideal at this point?
