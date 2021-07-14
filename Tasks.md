@@ -54,6 +54,7 @@ Sorted in a rough priority order?
 		- things like default scale settings?
 	- [ ] decide on and config keybinds
 	- [ ] resolve issue where it doesn't exit when its window is closed
+		- the [x11 loop](https://github.com/eXeC64/imv/blob/master/src/x11_window.c#L333) doesn't handle window close events
 	- [ ] filter out the silly tiff warnings
 	- [ ] make an alias that always runs it in background?
 - [ ] rhythmq alerts / stream notifs
@@ -65,14 +66,20 @@ Sorted in a rough priority order?
 - [ ] nnoiseless package that can be used to override rnnoise
 - [ ] migrate server off DO
 - [ ] set up more public sites
+	- dj
+	- status
+	- stream (watch? spy?)
+	- monitoring
 - [x] disable twitch video autoplay
 	- [tracked by bttv](https://github.com/night/betterttv/issues/4405)
-- [ ] make exmc:// URLs work
-	- [ ] in urxvt
+- [x] make emxc:// URLs work
+	- [x] in urxvt
 	- [ ] in firefox
+- [ ] fix xdg-open
 - [ ] deploy qapi-rs update
 	- [ ] test new codegen with screenstub
 - [ ] screenstub clipboard solution/support
+- [ ] screenstub complete xinput support
 - [ ] set up video pipelines
 	- [x] handycam
 	- [x] gstreamer jpeg truncate filter
@@ -105,15 +112,20 @@ Sorted in a rough priority order?
 	- [ ] pipewire video?
 	- [ ] feed video from gst into obs
 		- or just stop using obs entirely?
+- [ ] Ryzen SMU overclock tool
+	- [ ] determine whether curve optimizer affects manual oc mode too
+	- [ ] test cpu clocks
 - [ ] finish the silly nix drv rust parser
 - [ ] expand mumble rpc commands
 	- alternatively add keybinds instead
 	- bonus points for exposing all keybinds commands over rpc
+- [ ] finish move to polybar
 - [ ] finalize mpd-youtube-dl
 - [ ] tf-nix updates
 	- [ ] fix bugs
 	- [ ] move example away from DO
-		- [ ] evaluate and decide on a better provider
+		- [x] evaluate and decide on a better provider
+			- criteria: can upload initial image via tf, free/cheap for a single small test server
 	- [ ] update examples
 	- [x] support 1.0
 - [ ] objective wakefulness testing
@@ -129,10 +141,14 @@ Sorted in a rough priority order?
 
 More boring existence and organizational things.
 
+- [x] install fluffychat (depressing) or some other matrix client because element ios is garbage
+	- [ ] finish customizing, mute element ios, make sure there aren't better clients
+- [ ] look into network issues again
+- [x] fix "cannot find the slot for index" alsa issue
 - [ ] organize some boxes
 - [ ] decent terminal mirroring setup
 	- compare tty-share vs warp vs upterm vs tmate vs ttyd vs wetty and gotty?
-- [ ] find kit train vod
+- [x] find kit train vod
 - [x] recover keyboard from coffee bath
 	- [x] check all sockets
 	- [x] put case together
@@ -168,7 +184,9 @@ More boring existence and organizational things.
 - [ ] call person
 - [ ] fix bios settings
 	- [ ] figure out max 1T speed
-	- [ ] figure out per-ccx freq limits
+	- [ ] figure out max speed (4400?)
+	- [x] figure out per-ccx freq limits
+		- not convinced this is really worth it vs PBO anymore :<
 - [ ] practice keyboard layout stuff
 - [ ] soundproof door
 - [ ] exercise routine
