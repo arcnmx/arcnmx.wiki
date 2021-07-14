@@ -2,218 +2,112 @@
 
 Tracking things that need doing, and ~~probably will~~ might be done eventually.
 
-Sorted in a rough priority order?
+## Tags
 
-- [x] recording stuff.rec
-- [x] coc disable cursor hover
-- [x] sort task list more
-- [x] update mautrix-whatsapp
-- [ ] set up audio pipelines
-	- [x] stream
-		- [x] dual audio for rhythm games?
-		- [ ] auto mute depending on song played
-			- just store archives with original audio instead?
-	- [ ] pipewire config
-		- [x] write UCM profiles
-			- [x] S/PDIF device not showing?
-			- [ ] Modifiers should show as profiles
-		- [x] compile new "remap" plugin for old alsa, provide via ALSA_PLUGIN_DIR
-		- [ ] move from session manager to wireplumber
-			- [ ] lua events that propagate volume changes from virtual sinks to devices
-			- [ ] disable monitor-volume on null sinks
-		- [ ] rnnoise ladspa
-		- [ ] webrtc pipewire
-	- [x] convert asound remap config into nix
-	- [ ] write a paswitch replacement
-		- should support source remapping as well as sinks
-		- pipewire-specific doesn't even really matter?
-	- [ ] find or write a new mixer for volume control
-		- ncpamixer is crashy garbage, and even worse on pipewire
-		- pavucontrol is invasive with how it monitors all streams for visual feedback, plus gui bad
-		- pulse api is still probably ideal at this point?
-- [x] fix actions failures
-- [ ] fix stream encode options
-	- [ ] validate av sync
-	- [ ] validate handcam vs game video sync
-	- [ ] framedrops
-- [x] launch recode and more with `nice`
-- [x] add alsa to path despite not enabled
-- [ ] obs-nvfbc
-	- [x] derivation
-	- [x] privdata
-- [x] import djmax songlist into rhythmq
-	- [x] upload and enable all packs (in order)
-- [x] fix nixexprs-rust ci
-- [x] weechat buffer management/sorting
-	- [x] navigation
-- [x] flickering monitor is annoying
-- [ ] irc
-	- [ ] heisenbridge
-- [ ] move from feh to imv
-	- [ ] configure as a home-manager module
-		- things like default scale settings?
-	- [ ] decide on and config keybinds
-	- [ ] resolve issue where it doesn't exit when its window is closed
-		- the [x11 loop](https://github.com/eXeC64/imv/blob/master/src/x11_window.c#L333) doesn't handle window close events
-	- [ ] filter out the silly tiff warnings
-	- [ ] make an alias that always runs it in background?
-- [ ] rhythmq alerts / stream notifs
-	- is just a GET? not json though .-.
-- [x] fix nixexpr/actions failure
-	- what package in cache is corrupt?
-	- can it be worked around by changing the derivation?
-- [ ] figure out layout
-- [ ] nnoiseless package that can be used to override rnnoise
-- [ ] migrate server off DO
-- [ ] set up more public sites
-	- dj
-	- status
-	- stream (watch? spy?)
-	- monitoring
-- [x] disable twitch video autoplay
-	- [tracked by bttv](https://github.com/night/betterttv/issues/4405)
-- [x] make emxc:// URLs work
-	- [x] in urxvt
-	- [ ] in firefox
-- [ ] fix xdg-open
+- boring: existence and organizational things
+- pandemic: irrelevant before outside exists again
+- help: could be done by anyone
+
+## Priority
+
+- [ ] organize some boxes {boring}
+- [ ] gstreamer readonly buffer element to prevent v4l2src buffers from being reused
+- [ ] finish nix drv rust parser
+- [ ] fix laptop audio
+- [ ] migrate server off of DO
+- [ ] objective wakefulness testing
+	- and other mood/sleep tracking indicators?
+
+## Things
+
+Roughly sorted by priority.
+
+- [ ] unbind `^C` in normal mode
+- [ ] fix imv [event loop](https://github.com/eXeC64/imv/blob/master/src/x11_window.c#L333) not handling window close events {help}
+- [ ] finish move to polybar
+- [ ] firefox UI rewrite
+- [ ] pipewire ladspa/rnnoise setup
+- [ ] pipewire webrtc
+- [ ] move to wireplumber
+	- [ ] lua events that propagate volume changes from virtual sinks to devices
+	- [ ] disable monitor-volume on null sinks
+- [ ] looking-glass windows host app
+	- [x] cross-compile from nix
+	- [ ] fix fbc rotation capture {help}
+	- [ ] restrict capture speed?
+		- ensure host only captures as often as the client need new frames - assuming it doesn't already
+- [ ] finalize mpd-youtube-dl {help}
 - [ ] deploy qapi-rs update
 	- [ ] test new codegen with screenstub
-- [ ] screenstub clipboard solution/support
-- [ ] screenstub complete xinput support
-- [ ] set up video pipelines
-	- [x] handycam
-	- [x] gstreamer jpeg truncate filter
-		- [x] pipeline needs to trigger i2c sensor conf
-			- currently done lazily but w/e
-		- [x] set up systemd service
-			- gst-rtsp-launch or just plain socket activation?
-				- latter would avoid using slow rtpjpegpay so...
-				- rtsp-launch also adds like 0.5s latency for some reason???
-			- [x] check latency with gst rtp pay thing
-				- seems okay though high cpu usage?
-				- [x] check latency with tcp vs udp
-					- 90% cpu??? tcp is okay as long as bandwidth is under link speed but... vs 50% using tcpserversink :<
-			- [ ] pipeline stalls cause v4l2src to die... why???
-				- v4l2loopback seems like a buggy mess but also I blame gst for buffering more buffers than I'm asking it to..?
-				- if I had to guess it's that videoconvert is happening in-place..?
-	- [ ] gstreamer programmable pipeline
-		- [ ] change encoding quality (or move to gpu) when system overloaded
-	- [ ] looking-glass windows host app
-		- [x] cross-compile from nix
-		- [ ] fix fbc rotation capture
-		- [ ] restrict capture speed?
-			- ensure host only captures as often as the client need new frames - assuming it doesn't already
-	- [x] run obs with gst plugin
-	- [x] ferry video out of obs without encoder
-		- problem: multitrack flv may not be available in ffmpeg/gstreamer?
-		- solution: turn off vods, upload separately?
-	- [x] stream video tee and do more fanciness
-		- gstreamer ipc? v4l2 loopback? pipewire link?
-	- [ ] pipewire video?
-	- [ ] feed video from gst into obs
-		- or just stop using obs entirely?
-- [ ] Ryzen SMU overclock tool
-	- [ ] determine whether curve optimizer affects manual oc mode too
-	- [ ] test cpu clocks
-- [ ] finish the silly nix drv rust parser
-- [ ] expand mumble rpc commands
-	- alternatively add keybinds instead
-	- bonus points for exposing all keybinds commands over rpc
-- [ ] finish move to polybar
-- [ ] finalize mpd-youtube-dl
 - [ ] tf-nix updates
 	- [ ] fix bugs
 	- [ ] move example away from DO
-		- [x] evaluate and decide on a better provider
-			- criteria: can upload initial image via tf, free/cheap for a single small test server
 	- [ ] update examples
-	- [x] support 1.0
-- [ ] objective wakefulness testing
-	- and other mood/sleep tracking indicators?
-- [ ] firefox UI rewrite
-- [ ] unbind `^C` in normal mode
+- [ ] screenstub clipboard solution/support {help}
+- [ ] screenstub complete xinput support {help}
+- [ ] set up more public sites (dj, status, stream, monitoring)
+- [ ] irc
+	- [ ] heisenbridge
+- [ ] configure imv via home-manager (keybinds, default scale, etc)
+	- [ ] filter out the silly tiff warnings
+	- [ ] make an alias that always runs it in background?
+- [ ] fix stream encode options {boring}
+	- [ ] validate av sync
+	- [ ] validate handcam vs game video sync
+	- [ ] framedrops
+- [ ] investigate and try out org-roam
+- [ ] figure out layout
+- [ ] find a decent ios matrix client {boring, help}
+- [ ] look into network issues again {boring}
+- [ ] decent terminal mirroring setup {boring}
+	- compare tty-share vs warp vs upterm vs tmate vs ttyd vs wetty and gotty?
+- [ ] figure out max ddr4 speed (4400?) {boring}
+- [ ] merge all this into taskwarrior {boring}
+- [ ] set up dev cams {boring}
+- [ ] finish moving disks around {boring}
+
+## Ignore
+
+A wishlist of nice-to-haves and things to eventually fix?
+
+- [ ] ALSA UCM modifiers should show as pipewire profiles
+- [ ] write or find a paswitch replacement {help}
+	- should support source remapping as well as sinks
+	- pipewire-specific doesn't even really matter?
+	- pipewire might have an auto-move follow-default behaviour?
+- [ ] find or write a new mixer for volume control
+	- ncpamixer is crashy garbage, and even worse on pipewire
+	- pavucontrol is invasive with how it monitors all streams for visual feedback, plus gui bad
+	- pulse api is still probably ideal at this point?
+- [ ] obs-nvfbc
+- [ ] rhythmq alerts / stream notifs
+	- is just a GET? not json though .-.
+- [ ] nnoiseless package that can be used to override rnnoise {help}
+- [ ] make emxc:// URLs work in firefox {help}
+- [ ] expand mumble rpc commands {help}
+	- alternatively add keybinds instead
+	- bonus points for exposing all keybinds commands over rpc
+- [ ] fix xdg-open
+- [ ] Ryzen SMU overclock tool
+	- [ ] determine whether curve optimizer affects manual oc mode too
+	- [ ] test cpu clocks
 - [ ] fix buggy zsh completion cursor positioning
 - [ ] asset/inventory management system
-- [ ] fix laptop audio
-- [ ] investigate and try out org-roam
-
-## Boring
-
-More boring existence and organizational things.
-
-- [x] install fluffychat (depressing) or some other matrix client because element ios is garbage
-	- [ ] finish customizing, mute element ios, make sure there aren't better clients
-- [ ] look into network issues again
-- [x] fix "cannot find the slot for index" alsa issue
-- [ ] organize some boxes
-- [ ] decent terminal mirroring setup
-	- compare tty-share vs warp vs upterm vs tmate vs ttyd vs wetty and gotty?
-- [x] find kit train vod
-- [x] recover keyboard from coffee bath
-	- [x] check all sockets
-	- [x] put case together
-	- [x] pick switches
-		- 50x FFFF tactile main
-		- 9x Turq tealios ??g mods
-		- 7x box jade esc+ctrl
-		- 16x box pink fn
-		- 12x halo trues/clears
-		- 4x NK Cream arrows
-		- 1x Turq tealios 63g Space
-		- [x] remove pcb mount stems
-	- [x] pick keycaps
-	- [x] put together
-	- [x] adjust!
-- [x] put label thing on switch
-- [x] buy 2x trs extension
-- [x] delete stored stream encodes, also put them in subfolder
-	- [x] automate this conversion
-	- [ ] automate deletion/cleanup
-- [ ] get more usb ports for power?
-- [x] clean monitor screens (turn off first!)
-- [x] convert echo
-- [x] check 'k' key switch and replace it?
-	- covered it in coffee so whatever too late now
-- [x] irc bot
-- [x] install KSM
-	- [x] unnamed clone too/instead?
-	- [x] get songs
-- [x] go to post office and pick up mail
-- [x] print amazon return label
-- [x] get cosmothing
-- [ ] call person
-- [ ] fix bios settings
-	- [ ] figure out max 1T speed
-	- [ ] figure out max speed (4400?)
-	- [x] figure out per-ccx freq limits
-		- not convinced this is really worth it vs PBO anymore :<
-- [ ] practice keyboard layout stuff
-- [ ] soundproof door
-- [ ] exercise routine
-- [ ] write more status updates
-- [ ] merge all this into taskwarrior
-- [ ] address backlog of emails and records
-	- set up a workflow and slowly work on this each day?
-- [ ] take some time to learn basics of fd and sd
-- [x] consider re-enabling X compositor
-	- [ ] decide whether to keep or not
-	- without firefox: usage around 1500MB total (~400 of that mpv?)
-	- with firefox: usage around 2500MB total
-		- with picom: little difference?
-- [ ] recycle old hardware
-- [x] fix glasses with super glue
-	- I just snapped them instead
-- [ ] ctrl+scroll in urxvt is actually really useful
-	- [ ] this should be a thing in your browser too
-- [ ] set up dev cams?
-- [x] get/find extension cable for headset
-	- either trrs or 2x trs cables
-- [ ] investigate tmux alternatives
+- [ ] gstreamer programmable pipeline
+	- [ ] change encoding quality (or move to gpu) when system overloaded
+- [ ] feed video from gst into obs
+	- or just stop using obs entirely?
+- [ ] pipewire video
+- [ ] fix alsa index reorder {boring}
+- [ ] automate video deletion/cleanup {boring}
+- [ ] get more usb ports for power {boring}
+- [ ] soundproof door {boring}
+- [ ] investigate tmux alternatives {boring, pandemic}
 	- maybe abduco with `vim +term` and make it easy to reattach/list?
 	- i3 export/reopen to save layouts
 	- wezterm?
-	- not so relevant until pandemic ends
-- [ ] figure out vpn situation
-	- not so relevant until pandemic ends
+- [ ] figure out vpn connectivity {boring, pandemic}
+- [ ] support multichannel flv audio
+- [ ] track rhythm game songs and auto-mute second channel
 
 <!-- vim: :set signcolumn=no nonumber norelativenumber cmdheight=1 : -->
