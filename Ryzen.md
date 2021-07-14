@@ -17,11 +17,11 @@ I sometimes obsess over efficiency and speed and things.
 
 #### Curve Optimizer
 
-- Max CPU Boost Clock Override: 125MHz
-- -16, -11, -22, -22, -22, -22, -16, -11
-- -23, -23, -23, -23, -23, -23, -23, -23
+- Max CPU Boost Clock Override: 25MHz
+- -17, +01, -18, -30, -30, -30, -04, -07
+- -18, -13, -25, -11, -22, -18, -30, -18
 
-(not entirely thoroughly tested, consider -8 a more conservative all-core adjustment)
+(still tweaking)
 
 #### Voltages
 
@@ -110,6 +110,10 @@ May require excessive voltage or CADBUS adjustment.
 
 3333 MT/s tentatively, but needs more testing. Couldn't get 3400CL14 1T working in any
 configuration. Doesn't seem worth it.
+
+#### 4400 MT/s
+
+Attempt to test excessively high speeds and compare to see whether it's worth the latency hit.
 
 #### CL14
 
