@@ -11,10 +11,10 @@ Tracking things that need doing, and ~~probably will~~ might be done eventually.
 ## Priority
 
 - [ ] organize some boxes {boring}
-- [ ] gstreamer readonly buffer element to prevent v4l2src buffers from being reused
+- [x] gstreamer readonly buffer element to prevent v4l2src buffers from being reused
 - [ ] recycle old hardware {boring}
 - [ ] finish nix drv rust parser
-- [ ] fix laptop audio
+- [x] fix laptop audio
 - [ ] migrate server off of DO
 - [ ] objective wakefulness testing
 	- and other mood/sleep tracking indicators?
@@ -23,23 +23,33 @@ Tracking things that need doing, and ~~probably will~~ might be done eventually.
 
 Roughly sorted by priority.
 
-- [ ] unbox the box
-- [ ] unbind `^C` in normal mode
-- [ ] fix imv [event loop](https://github.com/eXeC64/imv/blob/master/src/x11_window.c#L333) not handling window close events {help}
-- [ ] finish move to polybar
+- [ ] fix xbox controller on guest
+- [ ] report spectrum issues
+	- crash
+	- usb cuts in and out
+	- no input switching
+- [x] unbox the box
+	- [x] clean paw prints off
+	- [x] swap dp cable for hdmi
+	- [x] investigate DDC input switching
+- [x] unbind `^C` in normal mode
+- [x] fix imv [event loop](https://github.com/eXeC64/imv/blob/master/src/x11_window.c#L333) not handling window close events {help}
+- [x] finish move to polybar
 - [ ] firefox UI rewrite
 - [ ] pipewire ladspa/rnnoise setup
 - [ ] pipewire webrtc
 - [ ] urxvt ctrl+scroll binding/speed
 	- [ ] add to browser?
 - [ ] move to wireplumber
+	- [ ] convert json to lua tables {help}
 	- [ ] lua events that propagate volume changes from virtual sinks to devices
 	- [ ] disable monitor-volume on null sinks
 - [ ] looking-glass windows host app
 	- [x] cross-compile from nix
 	- [ ] fix fbc rotation capture {help}
-	- [ ] restrict capture speed?
+	- [ ] restrict capture speed
 		- ensure host only captures as often as the client need new frames - assuming it doesn't already
+	- [ ] support capture scale {help}
 - [ ] finalize mpd-youtube-dl {help}
 - [ ] deploy qapi-rs update
 	- [ ] test new codegen with screenstub
@@ -47,14 +57,14 @@ Roughly sorted by priority.
 	- [ ] fix bugs
 	- [ ] move example away from DO
 	- [ ] update examples
+	- [ ] flakeify?
 - [ ] screenstub clipboard solution/support {help}
 - [ ] screenstub complete xinput support {help}
 - [ ] set up more public sites (dj, status, stream, monitoring)
 - [ ] irc
 	- [ ] heisenbridge
 - [ ] configure imv via home-manager (keybinds, default scale, etc)
-	- [ ] filter out the silly tiff warnings
-	- [ ] make an alias that always runs it in background?
+	- [x] make an alias that always runs it in background
 - [ ] fix stream encode options {boring}
 	- [ ] validate av sync
 	- [ ] validate handcam vs game video sync
@@ -74,12 +84,14 @@ Roughly sorted by priority.
 
 A wishlist of nice-to-haves and things to eventually fix?
 
+- [ ] organize overflowing/unsorted neat list
 - [ ] ALSA UCM modifiers should show as pipewire profiles
 - [ ] write or find a paswitch replacement
 	- should support source remapping as well as sinks
 	- pipewire-specific doesn't even really matter?
 	- pipewire might have an auto-move follow-default behaviour?
 - [ ] find or write a new mixer for volume control {help}
+	- look into pulsemixer again!
 	- ncpamixer is crashy garbage, and even worse on pipewire
 	- pavucontrol is invasive with how it monitors all streams for visual feedback, plus gui bad
 	- pulse api is still probably ideal at this point?
