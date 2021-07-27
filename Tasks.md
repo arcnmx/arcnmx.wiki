@@ -13,7 +13,7 @@ Tracking things that need doing, and ~~probably will~~ might be done eventually.
 - [ ] organize some boxes {boring}
 - [x] gstreamer readonly buffer element to prevent v4l2src buffers from being reused
 - [ ] recycle old hardware {boring}
-- [ ] finish nix drv rust parser
+- [x] finish nix drv rust parser
 - [x] fix laptop audio
 - [ ] migrate server off of DO
 - [ ] objective wakefulness testing
@@ -35,21 +35,22 @@ Roughly sorted by priority.
 - [x] unbind `^C` in normal mode
 - [x] fix imv [event loop](https://github.com/eXeC64/imv/blob/master/src/x11_window.c#L333) not handling window close events {help}
 - [x] finish move to polybar
+- [ ] looking-glass windows host app
+	- [x] cross-compile from nix
+	- [ ] fix fbc rotation capture {help}
+		- works enough for my purposes, but not a proper fix
+	- [x] restrict capture speed
+		- ensure host only captures as often as the client need new frames - assuming it doesn't already
+	- [x] support capture scale {help}
 - [ ] firefox UI rewrite
-- [ ] pipewire ladspa/rnnoise setup
-- [ ] pipewire webrtc
 - [ ] urxvt ctrl+scroll binding/speed
 	- [ ] add to browser?
 - [ ] move to wireplumber
 	- [ ] convert json to lua tables {help}
 	- [ ] lua events that propagate volume changes from virtual sinks to devices
 	- [ ] disable monitor-volume on null sinks
-- [ ] looking-glass windows host app
-	- [x] cross-compile from nix
-	- [ ] fix fbc rotation capture {help}
-	- [ ] restrict capture speed
-		- ensure host only captures as often as the client need new frames - assuming it doesn't already
-	- [ ] support capture scale {help}
+- [ ] pipewire ladspa/rnnoise setup
+- [ ] pipewire webrtc
 - [ ] finalize mpd-youtube-dl {help}
 - [ ] deploy qapi-rs update
 	- [ ] test new codegen with screenstub
