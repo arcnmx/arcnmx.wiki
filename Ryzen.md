@@ -18,22 +18,39 @@ I sometimes obsess over efficiency and speed and things.
 #### Curve Optimizer
 
 - Max CPU Boost Clock Override: 25MHz
-- -17, +01, -18, -30, -30, -30, -04, -07
-- -18, -13, -25, -11, -22, -18, -30, -18
+- -14, +02, -12, -30, -28, -27, -03, -00
+- -18, -12, -25, -08, -20, -14, -26, -12
 
-(still tweaking)
+##### Stability
+
+200 hours CoreCycler (~12hr per core)
+
+##### Wiggle Room
+
+Untested configurations that could be stable:
+
+- core 02: -13
+- core 04: -29, -30?
+- core 05: -29, -28
+- core 06: -4?
+- core 08: -19
+- core 10: -2
+- core 11: -9
+- core 12: -21
+- core 14: -27
+- core 15: -13
 
 #### Voltages
 
-VCore: Normal (1.2V)
-DVID: +0.0V
+- VCore: Normal (1.2V)
+- DVID: +0.0V
 
 #### LLC
 
-VCore: Turbo
-SOC: High
-VCore Current Protection: Turbo
-PWM Phase: eXm
+- VCore: Turbo
+- SOC: High
+- VCore Current Protection: Turbo
+- PWM Phase: eXm
 
 ### CTR Diagnostic
 
